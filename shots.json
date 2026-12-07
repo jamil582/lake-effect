@@ -1,0 +1,429 @@
+[
+ {
+  "id": "c_theo",
+  "k": "keep",
+  "stage": 0,
+  "n": "Theo Whitlock",
+  "hue": 180,
+  "ch": 1,
+  "used": "The Centre, night",
+  "p": "Already made in the first batch, and used as the reference for Theo."
+ },
+ {
+  "id": "ref_rowan",
+  "k": "ref",
+  "stage": 1,
+  "n": "Reference sheet: Rowan",
+  "hue": 0,
+  "ch": 1,
+  "used": "Reference only, not shown in game",
+  "refs": [],
+  "tags": {},
+  "p": "Cinematic film still from a Toronto winter crime drama. chest-up reference portrait of Rowan, 38, forensic toxicologist of Filipino and Scottish-Canadian heritage, androgynous face with strong brows and fine lines at the eyes, short cropped dark hair greying at the temples, clean unmarked skin, watchful tired eyes, composed unreadable expression, wearing grey wool coat over navy scrubs, facing the camera with a neutral expression. Even soft light, plain grey wall, indoors. Shot on 35mm film with a 50mm lens at eye level, muted teal and slate palette with sodium orange accents, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated. The bottom centre of the frame is calm and uncluttered."
+ },
+ {
+  "id": "ref_ines",
+  "k": "ref",
+  "stage": 1,
+  "n": "Reference sheet: Ines",
+  "hue": 0,
+  "ch": 1,
+  "used": "Reference only, not shown in game",
+  "refs": [
+   "seed_ines"
+  ],
+  "tags": {
+   "seed_ines": "ines"
+  },
+  "p": "Cinematic film still from a Toronto winter crime drama. @ines, chest-up reference portrait of Ines, a 49-year-old Portuguese-Canadian woman, weathered face with deep lines around the eyes and mouth, silver-streaked dark hair pulled back in a low bun, small gold earrings, sharp tired eyes, wearing a long charcoal wool overcoat and a grey knit scarf like a commuter's, holding a paper coffee cup, facing the camera with a neutral expression. Even soft light, plain grey wall, indoors. Shot on 35mm film with a 50mm lens at eye level, muted teal and slate palette with sodium orange accents, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated. The bottom centre of the frame is calm and uncluttered."
+ },
+ {
+  "id": "ref_theo",
+  "k": "ref",
+  "stage": 1,
+  "n": "Reference sheet: Theo",
+  "hue": 0,
+  "ch": 1,
+  "used": "Reference only, not shown in game",
+  "refs": [
+   "c_theo"
+  ],
+  "tags": {
+   "c_theo": "theo"
+  },
+  "p": "Cinematic film still from a Toronto winter crime drama. @theo, chest-up reference portrait of Young man about 23, curly copper hair, wire glasses, eager smile slightly too wide, wearing white lab coat with a lanyard, facing the camera with a neutral expression. Even soft light, plain grey wall, indoors. Shot on 35mm film with a 50mm lens at eye level, muted teal and slate palette with sodium orange accents, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated. The bottom centre of the frame is calm and uncluttered."
+ },
+ {
+  "id": "ref_gord",
+  "k": "ref",
+  "stage": 1,
+  "n": "Reference sheet: Gord",
+  "hue": 0,
+  "ch": 1,
+  "used": "Reference only, not shown in game",
+  "refs": [
+   "c_gord"
+  ],
+  "tags": {
+   "c_gord": "gord"
+  },
+  "p": "Cinematic film still from a Toronto winter crime drama. @gord, chest-up reference portrait of Man in his seventies, bushy white eyebrows, ruddy cheeks, wearing cardigan over a plaid shirt, jeweller's loupe on a cord, facing the camera with a neutral expression. Even soft light, plain grey wall, indoors. Shot on 35mm film with a 50mm lens at eye level, muted teal and slate palette with sodium orange accents, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated. The bottom centre of the frame is calm and uncluttered."
+ },
+ {
+  "id": "ref_morrow",
+  "k": "ref",
+  "stage": 1,
+  "n": "Reference sheet: Morrow",
+  "hue": 0,
+  "ch": 1,
+  "used": "Reference only, not shown in game",
+  "refs": [
+   "c_morrow"
+  ],
+  "tags": {
+   "c_morrow": "morrow"
+  },
+  "p": "Cinematic film still from a Toronto winter crime drama. @morrow, chest-up reference portrait of Veterinarian in her early forties, dark curly hair, reading glasses pushed up, exhausted eyes, wearing teal scrubs, facing the camera with a neutral expression. Even soft light, plain grey wall, indoors. Shot on 35mm film with a 50mm lens at eye level, muted teal and slate palette with sodium orange accents, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated. The bottom centre of the frame is calm and uncluttered."
+ },
+ {
+  "id": "c_rowan",
+  "k": "still+clip",
+  "stage": 2,
+  "n": "Rowan Ashe",
+  "hue": 350,
+  "ch": 1,
+  "used": "Parkdale, 2 a.m.",
+  "refs": [
+   "ref_rowan"
+  ],
+  "p": "Cinematic film still from a Toronto winter crime drama. @rowan, Rowan, 38, forensic toxicologist of Filipino and Scottish-Canadian heritage, androgynous face with strong brows and fine lines at the eyes, short cropped dark hair greying at the temples, clean unmarked skin, watchful tired eyes, composed unreadable expression, in a dark knit sweater, medium shot seated at a small wooden desk in a Parkdale apartment at night, three-quarter view, Rowan looking toward frame right, hands resting on a closed black clothbound notebook, a cast-iron radiator and a dark window behind. Single desk lamp pool, amber streetlight through blinds, deep shadows. Shot on 35mm film with a 50mm lens at eye level, muted teal and slate palette with sodium orange accents, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated. The bottom centre of the frame is calm and uncluttered.",
+  "c": "The locked-off camera remains perfectly still as Rowan breathes slowly and glances toward the window, then back. Breath fogs faintly in the cold room. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "c_ines",
+  "k": "still+clip",
+  "stage": 2,
+  "n": "Det. Sgt. Ines Ferreira",
+  "hue": 30,
+  "ch": 1,
+  "used": "Cherry Beach",
+  "refs": [
+   "ref_ines"
+  ],
+  "p": "Cinematic film still from a Toronto winter crime drama. @ines, Ines, a 49-year-old Portuguese-Canadian woman, weathered face with deep lines around the eyes and mouth, silver-streaked dark hair pulled back in a low bun, small gold earrings, sharp tired eyes, a long charcoal wool overcoat and a grey knit scarf like a commuter's, holding a paper coffee cup, medium close-up on a frozen beach at dawn, looking toward frame left, grey lake ice and a frozen shoreline soft behind her. Overcast blue-hour dawn, soft flat light, faint red and blue emergency light spill. Shot on 35mm film with a 50mm lens at eye level, muted teal and slate palette with sodium orange accents, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated. The bottom centre of the frame is calm and uncluttered.",
+  "c": "Subtle handheld camera as she speaks to someone just off camera, calm and businesslike. Wind moves loose strands of hair and her breath fogs. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "c_ines_hard",
+  "k": "still+clip",
+  "stage": 2,
+  "n": "Ines, pulling Rowan off the case",
+  "hue": 15,
+  "ch": 1,
+  "used": "Suspicion above 70",
+  "refs": [
+   "ref_ines"
+  ],
+  "p": "Cinematic film still from a Toronto winter crime drama. @ines, Ines, a 49-year-old Portuguese-Canadian woman, weathered face with deep lines around the eyes and mouth, silver-streaked dark hair pulled back in a low bun, small gold earrings, sharp tired eyes, in a long charcoal wool overcoat and grey knit scarf, medium shot in a dim open-plan detectives' office at night, desks and files behind her, looking toward frame left, holding out her open hand, expression hard and disappointed. Single desk lamp, blinds casting stripes of sodium streetlight, deep shadows. Shot on 35mm film with a 50mm lens at eye level, muted teal and slate palette with sodium orange accents, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated. The bottom centre of the frame is calm and uncluttered.",
+  "c": "The locked-off camera remains perfectly still as she holds out her hand and waits, jaw tight, then looks away for a moment and back. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "c_theo_spit",
+  "k": "still+clip",
+  "stage": 2,
+  "n": "Theo at the breakwater",
+  "hue": 210,
+  "ch": 1,
+  "used": "Finale",
+  "refs": [
+   "ref_theo"
+  ],
+  "p": "Cinematic film still from a Toronto winter crime drama. @theo, Young man about 23, curly copper hair, wire glasses, eager smile slightly too wide, in a dark puffer jacket, medium close-up at night on an empty lakeside breakwater of rubble and rebar, looking toward frame left, calm unsettling smile, clean dry lips, snow blowing through the light. Headlights cutting through blowing snow, distant city glow. Shot on 35mm film with a 50mm lens at eye level, muted teal and slate palette with sodium orange accents, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated. The bottom centre of the frame is calm and uncluttered.",
+  "c": "The camera slowly pushes in as he tilts his head and smiles calmly, speaking softly. Snow drifts through the headlight beams. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "title_open",
+  "k": "still+clip",
+  "stage": 2,
+  "n": "Title: lake at dawn",
+  "hue": 200,
+  "used": "Title screen",
+  "refs": [],
+  "p": "Cinematic film still from a Toronto winter crime drama. Grey Lake Ontario at blue-hour dawn, lake ice and frozen spray on the rocks in the foreground, low fog on the water, the city only a faint distant shape in the fog, a single faint red and blue light far away on the shoreline. Overcast blue-hour dawn, soft flat light, faint red and blue emergency light spill. Shot on 35mm film with a 28mm lens at eye level, muted teal and slate palette with sodium orange accents, cold overcast air, visible breath in the distance, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated. The bottom centre of the frame is calm and uncluttered.",
+  "c": "The camera slowly drifts right along the frozen shore as fog moves over the water and the distant light pulses. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "s1_cherry_beach",
+  "k": "still+clip",
+  "stage": 2,
+  "n": "Cherry Beach crime scene",
+  "hue": 205,
+  "used": "Scene 1",
+  "refs": [],
+  "p": "Cinematic film still from a Toronto winter crime drama. A frozen beach at dawn, a body under a grey tarp near the waterline, police tape strung between leaning posts, two officers in parkas far behind, lake ice and frozen spray on the rocks. Overcast blue-hour dawn, soft flat light, faint red and blue emergency light spill. Shot on 35mm film with a 28mm lens at eye level, muted teal and slate palette with sodium orange accents, cold overcast air, visible breath in the distance, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated. The bottom centre of the frame is calm and uncluttered.",
+  "c": "The locked-off camera remains perfectly still as police tape snaps in the wind. Fine snow drifts across the sand and the officers' breath fogs. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "map_toronto",
+  "k": "still",
+  "stage": 2,
+  "n": "Case map",
+  "hue": 220,
+  "used": "Choosing a lead",
+  "refs": [],
+  "p": "Cinematic film still from a Toronto winter crime drama. Top-down view of a stylised street map of downtown Toronto pinned to a corkboard, red string between four pins along the waterfront and the west end, blank index cards and polaroids, a tarnished brass token with a cut-out centre pinned in the middle. Single desk lamp pool, amber streetlight through blinds, deep shadows. Shot on 35mm film with a 35mm lens at eye level, muted teal and slate palette with sodium orange accents, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated. The bottom centre of the frame is calm and uncluttered."
+ },
+ {
+  "id": "s3_kensington",
+  "k": "still+clip",
+  "stage": 2,
+  "n": "Kensington Market, coin shop",
+  "hue": 40,
+  "used": "Gord",
+  "refs": [],
+  "p": "Cinematic film still from a Toronto winter crime drama. Kensington Market in late afternoon, Victorian brick storefronts with blank painted signboards, grey slush banks, streetcar wires overhead, a narrow staircase down to a basement shop with a fogged window and trays of brass tokens inside, people in parkas and toques passing. Warm tungsten bulb, orange heater glow, cold window light behind. Shot on 35mm film with a 28mm lens at eye level, muted teal and slate palette with sodium orange accents, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated. The bottom centre of the frame is calm and uncluttered.",
+  "c": "Subtle handheld camera slowly descends the basement stairs as snow falls and passers-by cross the frame. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "s3_clinic",
+  "k": "still+clip",
+  "stage": 2,
+  "n": "Leslieville vet clinic",
+  "hue": 150,
+  "used": "Dr. Morrow",
+  "refs": [],
+  "p": "Cinematic film still from a Toronto winter crime drama. Inside a small veterinary clinic in Leslieville, frost on the window, a three-legged greyhound asleep on a blanket, a framed photo of two sisters on the counter, a streetcar blurred outside. Soft grey window light from the side, cool monitor glow. Shot on 35mm film with a 35mm lens at eye level, muted teal and slate palette with sodium orange accents, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated. The bottom centre of the frame is calm and uncluttered.",
+  "c": "The locked-off camera remains perfectly still as the greyhound breathes in its sleep and a streetcar slides past outside. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "s2_lab",
+  "k": "still+clip",
+  "stage": 2,
+  "n": "The Centre, night",
+  "hue": 190,
+  "used": "Scene 2",
+  "refs": [
+   "ref_rowan"
+  ],
+  "p": "Cinematic film still from a Toronto winter crime drama. @rowan, Rowan, 38, forensic toxicologist of Filipino and Scottish-Canadian heritage, androgynous face with strong brows and fine lines at the eyes, short cropped dark hair greying at the temples, clean unmarked skin, watchful tired eyes, composed unreadable expression, in a white lab coat over navy scrubs, seen from the side working alone at a steel bench in a windowless toxicology lab at night, rows of instruments with small green status lights. Flat cold fluorescent light with a green tint, cool bounce off steel benches. Shot on 35mm film with a 35mm lens at eye level, muted teal and slate palette with sodium orange accents, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated. The bottom centre of the frame is calm and uncluttered.",
+  "c": "The camera slowly pushes in as Rowan works at the bench. Status lights blink and one fluorescent tube flickers. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "s4_apartment",
+  "k": "still+clip",
+  "stage": 2,
+  "n": "Rowan's Parkdale apartment",
+  "hue": 340,
+  "used": "The ledger",
+  "refs": [
+   "ref_rowan"
+  ],
+  "p": "Cinematic film still from a Toronto winter crime drama. @rowan, Rowan, 38, forensic toxicologist of Filipino and Scottish-Canadian heritage, androgynous face with strong brows and fine lines at the eyes, short cropped dark hair greying at the temples, clean unmarked skin, watchful tired eyes, composed unreadable expression, in a dark knit sweater, kneeling in a Parkdale walk-up at 2 a.m., lifting a loose floorboard to reveal a black clothbound notebook with a tarnished brass token tied to its ribbon, a cast-iron radiator, the lake through the window. Single desk lamp pool, amber streetlight through blinds, deep shadows. Shot on 35mm film with a 35mm lens at eye level, muted teal and slate palette with sodium orange accents, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated. The bottom centre of the frame is calm and uncluttered.",
+  "c": "The camera slowly pushes in as Rowan lifts the notebook and opens it to a page with a folded-down corner. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "s5_spit",
+  "k": "still+clip",
+  "stage": 2,
+  "n": "Leslie Street Spit, 4 a.m.",
+  "hue": 215,
+  "used": "Finale",
+  "refs": [],
+  "p": "Cinematic film still from a Toronto winter crime drama. Night on a long empty breakwater of rubble and rebar with black water on both sides, a lone parked car with headlights on pointing toward the lake, an unlit old lighthouse, the city a distant glow across the water, a sodium lamp at a far gate. Headlights cutting through blowing snow, distant city glow. Shot on 35mm film with a 28mm lens at eye level, muted teal and slate palette with sodium orange accents, cold overcast air, visible breath in the distance, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated. The bottom centre of the frame is calm and uncluttered.",
+  "c": "The camera slowly pushes in toward the car as snow blows through the headlight beams. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "end_badge",
+  "k": "still+clip",
+  "stage": 2,
+  "n": "Ending: stay free",
+  "hue": 0,
+  "used": "Name the killer, stay free",
+  "refs": [
+   "ref_rowan"
+  ],
+  "p": "Cinematic film still from a Toronto winter crime drama. @rowan, Rowan, 38, forensic toxicologist of Filipino and Scottish-Canadian heritage, androgynous face with strong brows and fine lines at the eyes, short cropped dark hair greying at the temples, clean unmarked skin, watchful tired eyes, composed unreadable expression, in a dark knit sweater, at a small kitchen sink at dawn, burning the pages of a black clothbound notebook one at a time, a steamed-up window onto the grey lake behind. Single desk lamp pool, amber streetlight through blinds, deep shadows. Shot on 35mm film with a 35mm lens at eye level, muted teal and slate palette with sodium orange accents, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated. The bottom centre of the frame is calm and uncluttered.",
+  "c": "The locked-off camera remains perfectly still as a page curls and burns in the sink and Rowan turns toward the window. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "end_court",
+  "k": "still+clip",
+  "stage": 2,
+  "n": "Ending: lose everything",
+  "hue": 355,
+  "used": "Name the killer, lose everything",
+  "refs": [
+   "ref_rowan",
+   "ref_ines"
+  ],
+  "p": "Cinematic film still from a Toronto winter crime drama. A Toronto courtroom, seen from the back of the public gallery. In the left foreground, alone on an empty wooden bench, @rowan, Rowan, 38, androgynous, short cropped dark hair greying at the temples, grey wool coat over navy scrubs, three-quarter profile, face clearly visible. No one sits near Rowan. Far ahead in the front row, small and seen only from behind, @ines, silver-streaked dark hair in a low bun, charcoal overcoat. Beyond her, a black notebook in a clear evidence bag on the exhibit table. Flat cold light from high windows. 35mm film, muted teal and slate palette with sodium orange accents, fine grain, lifted blacks, naturalistic and understated. The bottom centre of the frame is calm and uncluttered.",
+  "c": "The camera slowly pushes in toward Rowan in the grey wool coat on the left. A gloved hand enters from the right and lifts the evidence bag off the small table. Rowan does not turn, and slowly closes their eyes. The woman in the distance stays still, seen from behind. One continuous seamless shot, slow restrained motion, no cuts."
+ },
+ {
+  "id": "end_exposed",
+  "k": "still+clip",
+  "stage": 2,
+  "n": "Locked: the ledger seized",
+  "hue": 345,
+  "used": "Suspicion reaches 100",
+  "refs": [
+   "ref_rowan",
+   "ref_ines"
+  ],
+  "p": "Cinematic film still from a Toronto winter crime drama. A police interview room, @rowan, Rowan, 38, androgynous, short cropped dark hair greying at the temples, in grey wool coat over navy scrubs, sitting alone at a metal table with a black clothbound notebook in a clear evidence bag in front, @ines, Ines, a 49-year-old woman with silver-streaked dark hair in a low bun, in a long charcoal overcoat and grey scarf, standing by the door. Single desk lamp, blinds casting stripes of sodium streetlight, deep shadows. Shot on 35mm film with a 35mm lens at eye level, muted teal and slate palette with sodium orange accents, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated. The bottom centre of the frame is calm and uncluttered.",
+  "c": "The locked-off camera remains perfectly still as Ines slides the evidence bag across the table and Rowan does not touch it. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "end_ledger",
+  "k": "still+clip",
+  "stage": 2,
+  "n": "Ending: wrong name",
+  "hue": 330,
+  "used": "Wrong name",
+  "refs": [
+   "ref_rowan"
+  ],
+  "p": "Cinematic film still from a Toronto winter crime drama. @rowan, Rowan, 38, forensic toxicologist of Filipino and Scottish-Canadian heritage, androgynous face with strong brows and fine lines at the eyes, short cropped dark hair greying at the temples, clean unmarked skin, watchful tired eyes, composed unreadable expression, in a dark knit sweater, at a window facing the grey frozen lake at sunrise, writing a new name in a black clothbound notebook with a fountain pen. Single desk lamp pool, amber streetlight through blinds, deep shadows. Shot on 35mm film with a 35mm lens at eye level, muted teal and slate palette with sodium orange accents, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated. The bottom centre of the frame is calm and uncluttered.",
+  "c": "The camera slowly pushes in as Rowan closes the notebook and looks out at the empty lake. Gulls drift past. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "trailer_t1",
+  "k": "still+clip",
+  "stage": 2,
+  "n": "Trailer: the token",
+  "hue": 40,
+  "used": "Trailer only (shot 3)",
+  "refs": [],
+  "p": "Cinematic film still from a Toronto winter crime drama. Extreme close-up of a gloved hand held open in the cold, palm up, holding a tarnished brass token with a cut-out centre, a thin black ribbon tied through the hole and trailing over the fingers, fine snow settling on the dark glove, a frozen grey beach out of focus behind. Overcast blue-hour dawn, soft flat light, faint red and blue emergency light spill. Shot on 35mm film with a 50mm lens at eye level, muted teal and slate palette with sodium orange accents, cold overcast air, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated.",
+  "c": "The locked-off camera remains perfectly still as the gloved fingers slowly uncurl to reveal the token. The ribbon stirs in the wind and fine snow drifts past. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "trailer_t2",
+  "k": "still+clip",
+  "stage": 2,
+  "n": "Trailer: the ledger",
+  "hue": 340,
+  "used": "Trailer only (shot 6)",
+  "refs": [],
+  "p": "Cinematic film still from a Toronto winter crime drama. A black clothbound notebook lies open on a worn wooden desk under a single lamp, each page holding one handwritten name and a few lines of small neat notes, a gloved hand resting at the edge of a page, a black ribbon bookmark, a cold mug, frost at the corner of a dark window. Single desk lamp pool, amber streetlight through blinds, deep shadows. Shot on 35mm film with a 35mm lens slightly above the desk, muted teal and slate palette with sodium orange accents, cold overcast air, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated.",
+  "c": "The camera slowly pushes in as the gloved hand turns a single page of the notebook. The lamp light flickers faintly. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "trailer_t3",
+  "k": "still+clip",
+  "stage": 2,
+  "n": "Trailer: page twelve",
+  "hue": 345,
+  "used": "Trailer only (shot 15)",
+  "refs": [],
+  "p": "Cinematic film still from a Toronto winter crime drama. The black clothbound notebook on a windowsill at night, one page corner folded down, beside it slatted blinds bent open a finger's width, and through the gap a car idling in the snowy street below with its headlights on and exhaust rising, Victorian brick row houses opposite. Single desk lamp pool, amber streetlight through blinds, deep shadows. Shot on 35mm film with a 35mm lens at eye level, muted teal and slate palette with sodium orange accents, cold overcast air, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated.",
+  "c": "The locked-off camera remains perfectly still. Snow falls past the window and exhaust drifts up from the idling car below. Minimal subject motion only. Continuous, seamless shot."
+ },
+ {
+  "id": "c_ines_doubt",
+  "k": "clip",
+  "stage": 3,
+  "n": "Ines, pointed questions",
+  "hue": 25,
+  "ch": 1,
+  "used": "Suspicion above 40",
+  "fr": "c_ines",
+  "c": "The camera slowly pushes in as she narrows her eyes, asks a pointed question and waits in silence. Her breath fogs. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "c_theo_tell",
+  "k": "clip",
+  "stage": 3,
+  "n": "Theo, too quick",
+  "hue": 175,
+  "ch": 1,
+  "used": "Questioning Theo",
+  "fr": "c_theo",
+  "c": "The locked-off camera remains perfectly still as his smile falters, he answers too quickly, glances to the side and recovers the smile. A fluorescent tube flickers. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "c_gord",
+  "k": "clip",
+  "stage": 3,
+  "n": "Gord Lindqvist",
+  "hue": 45,
+  "ch": 1,
+  "used": "Kensington Market",
+  "fr": "c_gord",
+  "c": "Subtle handheld camera as he grumbles and gestures, animated, then holds up a small tarnished brass token with a cut-out centre. The heater glows. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "c_gord_excited",
+  "k": "clip",
+  "stage": 3,
+  "n": "Gord, thrilled",
+  "hue": 50,
+  "ch": 1,
+  "used": "Kensington Market",
+  "fr": "c_gord",
+  "c": "Subtle handheld camera as his eyes go wide, he talks fast and waves both hands, then reaches for an old desk phone. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "c_morrow",
+  "k": "clip",
+  "stage": 3,
+  "n": "Dr. Leah Morrow",
+  "hue": 140,
+  "ch": 1,
+  "used": "Leslieville clinic",
+  "fr": "c_morrow",
+  "c": "The locked-off camera remains perfectly still as she speaks quietly, guarded, looks down, then back up. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "c_morrow_angry",
+  "k": "clip",
+  "stage": 3,
+  "n": "Dr. Morrow, pushed too far",
+  "hue": 135,
+  "ch": 1,
+  "used": "Pressing Dr. Morrow",
+  "fr": "c_morrow",
+  "c": "The camera slowly pushes in as her grief turns to anger; she takes off her glasses and points toward a door off camera. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "trailer_r1",
+  "k": "still+clip",
+  "stage": 2,
+  "n": "Trailer: Rowan at the tape line",
+  "hue": 200,
+  "used": "Trailer only (shot 3)",
+  "refs": [
+   "ref_rowan"
+  ],
+  "p": "Cinematic film still from a Toronto winter crime drama. @rowan, Rowan, 38, forensic toxicologist of Filipino and Scottish-Canadian heritage, androgynous face with strong brows and fine lines at the eyes, short cropped dark hair greying at the temples, clean unmarked skin, watchful tired eyes, composed unreadable expression, in a grey wool coat over navy scrubs, medium close-up standing at a police tape line on a frozen beach at dawn, Rowan on the left third looking toward frame right, a grey tarp on the sand soft in the background, lake ice and frozen spray behind. Overcast blue-hour dawn, soft flat light, faint red and blue emergency light spill. Shot on 35mm film with a 50mm lens at eye level, muted teal and slate palette with sodium orange accents, cold overcast air, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated. Clean dry skin.",
+  "c": "The camera slowly pushes in as Rowan's eyes move to something off frame right. Breath fogs in the cold air and fine snow drifts past. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "trailer_r2",
+  "k": "still+clip",
+  "stage": 2,
+  "n": "Trailer: Rowan walks into the headlights",
+  "hue": 210,
+  "used": "Trailer only (shot 18)",
+  "refs": [
+   "ref_rowan",
+   "s5_spit"
+  ],
+  "p": "Cinematic film still from a Toronto winter crime drama. @rowan, Rowan, 38, forensic toxicologist of Filipino and Scottish-Canadian heritage, androgynous face with strong brows and fine lines at the eyes, short cropped dark hair greying at the temples, clean unmarked skin, watchful tired eyes, composed unreadable expression, in a grey wool coat, walking toward camera along the long snow-covered breakwater from @spit at night, a lone figure in the middle distance lit from the front by car headlights behind the camera, snow blowing through the beams, black water on both sides, the city a distant glow across the lake. Headlights cutting through blowing snow, distant city glow. Shot on 35mm film with a 28mm lens at eye level, muted teal and slate palette with sodium orange accents, cold overcast air, visible breath, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated.",
+  "c": "The locked-off camera remains still as Rowan walks steadily toward camera along the breakwater. Snow blows sideways through the headlight beams. Slow, restrained motion. Continuous, seamless shot."
+ },
+ {
+  "id": "trailer_r3",
+  "k": "still+clip",
+  "stage": 2,
+  "n": "Trailer: Rowan in the headlights",
+  "hue": 215,
+  "used": "Trailer only (shot 20)",
+  "refs": [
+   "ref_rowan",
+   "s5_spit"
+  ],
+  "p": "Cinematic film still from a Toronto winter crime drama. @rowan, Rowan, 38, forensic toxicologist of Filipino and Scottish-Canadian heritage, androgynous face with strong brows and fine lines at the eyes, short cropped dark hair greying at the temples, clean unmarked skin, watchful tired eyes, composed unreadable expression, in a grey wool coat, close-up at night on the breakwater from @spit, face lit hard from frame right by car headlights, Rowan looking toward frame right, snow crossing the beam, the lake black behind. Headlights cutting through blowing snow, distant city glow. Shot on 35mm film with a 50mm lens at eye level, muted teal and slate palette with sodium orange accents, cold overcast air, fine film grain, soft halation around lights, lifted blacks, low contrast, naturalistic and understated. Clean dry skin.",
+  "c": "The locked-off camera remains perfectly still as Rowan takes one slow breath that fogs in the headlight beam. Eyes steady, no other expression change. Snow drifts across the light. Minimal subject motion only. Continuous, seamless shot."
+ }
+]

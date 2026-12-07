@@ -1,0 +1,16 @@
+# Secrets: never commit the Runway API key
+.env
+.env.*
+
+# Local tool and OS files
+.claude/
+__pycache__/
+.DS_Store
+
+# Working files: spare takes, replaced files and pre-levelling audio
+media/takes/
+media/old/
+media/unlevelled/
+media/voice_test/
+trailer/frames/
+trailer/lake_effect_trailer_before_meter.mp4

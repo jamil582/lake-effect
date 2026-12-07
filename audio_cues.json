@@ -1,0 +1,480 @@
+{
+ "title": "Lake Effect sound effects and music",
+ "version": 2,
+ "date": "2026-12-07",
+ "notes": "Keys match the game's audio mixer in index.html: amb_<scene> loops; mus_<scene>_1 always plays, _2 above suspicion 40, _3 above 70, all cut at 100; sfx_<scene>_1 to _3 random spots every 8 to 20 s; sfx_<scene>_sig once on entering; sfx_<scene>_sus spot only above 40; sfx_token on a clue; sfx_radiator under endings and at 100. Scenes: title, beach, lab, hub, kensington, clinic, parkdale, spit, interview, end1, end2, end3. 'was' is the key used by the first run; 'copies' are extra keys that get the same file. Beds and spots are placeholders until field recordings replace them.",
+ "style": "Cold, sparse chamber noir. Felt piano, bowed double bass, detuned tape synth, lake wind as texture. No drums, no choir, no string swells, no vocals.",
+ "cues": [
+  {
+   "key": "amb_beach",
+   "kind": "bed",
+   "dur": 30,
+   "p": "Winter lakeshore at dawn: slushy waves lapping a frozen shoreline, low steady wind off a big lake, faint distant highway traffic hum. Calm, cold, no voices, no music.",
+   "was": "amb_s1_cherry_beach"
+  },
+  {
+   "key": "amb_lab",
+   "kind": "bed",
+   "dur": 30,
+   "p": "Quiet forensic laboratory at night: fume hood fan hum, faint HVAC, refrigerator compressor, occasional soft electronic beep from an instrument. Empty room, no voices, no music.",
+   "was": "amb_s2_lab"
+  },
+  {
+   "key": "amb_kensington",
+   "kind": "bed",
+   "dur": 30,
+   "p": "Snowy city market street, muffled crowd murmur under falling snow, a shop door bell now and then, a streetcar bell far away. Winter, no clear words, no music.",
+   "was": "amb_s3_kensington"
+  },
+  {
+   "key": "amb_clinic",
+   "kind": "bed",
+   "dur": 30,
+   "p": "Small veterinary clinic waiting room: fluorescent light buzz, HVAC, quiet indistinct murmur from a back room. No clear words, no music.",
+   "was": "amb_s3_clinic"
+  },
+  {
+   "key": "amb_parkdale",
+   "kind": "bed",
+   "dur": 30,
+   "p": "Old walk-up apartment at 2 a.m.: refrigerator hum, wind pressing on a single-pane window, a streetcar passing far below on the street. Very quiet, no voices, no music.",
+   "was": "amb_s4_apartment"
+  },
+  {
+   "key": "amb_spit",
+   "kind": "bed",
+   "dur": 30,
+   "p": "Exposed breakwater on a big lake at 4 a.m. in winter: hard open wind, waves breaking on concrete rubble, wind hissing through dead reeds. No voices, no music.",
+   "was": "amb_s5_spit"
+  },
+  {
+   "key": "amb_title",
+   "kind": "bed",
+   "dur": 30,
+   "p": "Lake wind at night over open water, slow and steady, very sparse, distant and lonely. No music, no voices.",
+   "was": "amb_title"
+  },
+  {
+   "key": "sfx_beach_1",
+   "kind": "spot",
+   "dur": 3,
+   "p": "A single gull call over a cold lake, distant.",
+   "was": "sfx_s1_gull"
+  },
+  {
+   "key": "sfx_beach_2",
+   "kind": "spot",
+   "dur": 4,
+   "p": "Thin ice plates knocking and clinking against each other at the water's edge.",
+   "was": "sfx_s1_ice_plates"
+  },
+  {
+   "key": "sfx_beach_sus",
+   "kind": "spot",
+   "dur": 3,
+   "p": "A police radio squelch and a short burst of unintelligible dispatcher chatter, outdoors.",
+   "was": "sfx_s1_radio"
+  },
+  {
+   "key": "sfx_beach_3",
+   "kind": "spot",
+   "dur": 4,
+   "p": "Boots crunching on frozen crusted sand, a few slow steps.",
+   "was": "sfx_s1_boots"
+  },
+  {
+   "key": "sfx_lab_1",
+   "kind": "spot",
+   "dur": 5,
+   "p": "A lab centrifuge spinning down and stopping with a soft click.",
+   "was": "sfx_s2_centrifuge"
+  },
+  {
+   "key": "sfx_lab_2",
+   "kind": "spot",
+   "dur": 2,
+   "p": "A small glass vial set down on a steel lab bench.",
+   "was": "sfx_s2_vial"
+  },
+  {
+   "key": "sfx_kensington_1",
+   "kind": "spot",
+   "dur": 6,
+   "p": "Faint upbeat cumbia music leaking from an open shop doorway on a snowy street, muffled, heard from outside.",
+   "was": "sfx_s3_doorway_music"
+  },
+  {
+   "key": "sfx_kensington_2",
+   "kind": "spot",
+   "dur": 2,
+   "p": "A single dog bark, muffled by snow, down a city street.",
+   "was": "sfx_s3_dog"
+  },
+  {
+   "key": "sfx_clinic_1",
+   "kind": "spot",
+   "dur": 2,
+   "p": "A metal kennel latch opening with a clank.",
+   "was": "sfx_s3_kennel"
+  },
+  {
+   "key": "sfx_clinic_2",
+   "kind": "spot",
+   "dur": 3,
+   "p": "A dog whining softly from a back room.",
+   "was": "sfx_s3_dog_whine"
+  },
+  {
+   "key": "sfx_parkdale_1",
+   "kind": "spot",
+   "dur": 6,
+   "p": "A neighbour's television heard through an apartment wall, muffled, no clear words.",
+   "was": "sfx_s4_tv_wall"
+  },
+  {
+   "key": "sfx_parkdale_2",
+   "kind": "spot",
+   "dur": 3,
+   "p": "Old heating pipes ticking as they warm up.",
+   "was": "sfx_s4_pipes"
+  },
+  {
+   "key": "sfx_parkdale_3",
+   "kind": "spot",
+   "dur": 2,
+   "p": "A car door shutting on the street below, heard from an upstairs window at night.",
+   "was": "sfx_s4_car_door"
+  },
+  {
+   "key": "sfx_spit_1",
+   "kind": "spot",
+   "dur": 3,
+   "p": "A gull startled off a breakwater, wings flapping and a sharp call, in wind.",
+   "was": "sfx_s5_gull_startle"
+  },
+  {
+   "key": "sfx_spit_2",
+   "kind": "spot",
+   "dur": 4,
+   "p": "A car engine ticking as it cools in cold night air.",
+   "was": "sfx_s5_engine_tick"
+  },
+  {
+   "key": "sfx_lab_sus",
+   "kind": "spot",
+   "dur": 1,
+   "p": "A single camera shutter click, close.",
+   "was": "sfx_camera_shutter"
+  },
+  {
+   "key": "sfx_beach_sig",
+   "kind": "signature",
+   "dur": 8,
+   "p": "Shelf ice groaning and cracking far out on a frozen lake, deep resonant booming twang echoing across the ice.",
+   "was": "sfx_sig_shelf_ice"
+  },
+  {
+   "key": "sfx_kensington_sig",
+   "kind": "signature",
+   "dur": 4,
+   "p": "A handful of small brass transit tokens sliding and clinking across a glass shop counter.",
+   "was": "sfx_sig_tokens"
+  },
+  {
+   "key": "sfx_clinic_sig",
+   "kind": "signature",
+   "dur": 8,
+   "p": "A slow steady beeping anaesthesia monitor in a quiet surgery room.",
+   "was": "sfx_sig_monitor"
+  },
+  {
+   "key": "sfx_radiator",
+   "kind": "signature",
+   "dur": 8,
+   "p": "An old cast-iron radiator knocking and banging in an irregular rhythm in a quiet apartment.",
+   "was": "sfx_radiator_knock",
+   "copies": [
+    "sfx_parkdale_sig"
+   ]
+  },
+  {
+   "key": "sfx_spit_sig",
+   "kind": "signature",
+   "dur": 10,
+   "p": "A car idling outdoors at night in wind, with a faint radio playing inside the closed car.",
+   "was": "sfx_sig_idling_car"
+  },
+  {
+   "key": "sfx_token",
+   "kind": "signature",
+   "dur": 4,
+   "p": "A single small brass coin dropped onto glass, one clear metallic ring, pitched low, long reverberant decay.",
+   "was": "sfx_token_ring"
+  },
+  {
+   "key": "sfx_end1_sig",
+   "kind": "signature",
+   "dur": 10,
+   "p": "Paper pages burning in a steel kitchen sink, soft fire crackle.",
+   "was": "sfx_fire_ledger"
+  },
+  {
+   "key": "amb_end2",
+   "kind": "bed",
+   "dur": 20,
+   "p": "Courtroom room tone: quiet hall ambience, a few coughs, paper rustling, no clear words.",
+   "was": "sfx_court_room_tone"
+  },
+  {
+   "key": "sfx_end3_sig",
+   "kind": "signature",
+   "dur": 4,
+   "p": "A pen scratching a name onto a fresh notebook page, close and quiet.",
+   "was": "sfx_pen_scratch"
+  },
+  {
+   "key": "mus_title_1",
+   "kind": "music",
+   "dur": 45,
+   "p": "Title theme for a quiet noir mystery game. Solo felt piano plays a tidy, even four-note phrase, then repeats it with one note held slightly too long. Very sparse, cold, with soft lake wind texture. D minor, 66 bpm.",
+   "was": "mus_title"
+  },
+  {
+   "key": "mus_beach_1",
+   "kind": "stem",
+   "dur": 60,
+   "p": "Calm, procedural underscore at a frozen lakeshore at dawn. Sparse felt piano and a soft cold pad. D minor, 66 bpm, loopable.",
+   "was": "mus_s1_cherry_beach_1"
+  },
+  {
+   "key": "mus_beach_2",
+   "kind": "stem",
+   "dur": 60,
+   "p": "Uneasy underscore at a frozen lakeshore at dawn. Sparse felt piano and cold pad over a low soft pulse at heartbeat tempo. D minor, 66 bpm, loopable.",
+   "was": "mus_s1_cherry_beach_2"
+  },
+  {
+   "key": "mus_beach_3",
+   "kind": "stem",
+   "dur": 60,
+   "p": "Tense underscore at a frozen lakeshore. Felt piano, low heartbeat pulse, detuned tape synth and one high sustained bowed tone. D minor, 66 bpm, loopable.",
+   "was": "mus_s1_cherry_beach_3"
+  },
+  {
+   "key": "mus_lab_1",
+   "kind": "stem",
+   "dur": 60,
+   "p": "Calm, clinical underscore in a forensic lab at night. Sparse felt piano, faint glassy synth, very quiet. A minor, 66 bpm, loopable.",
+   "was": "mus_s2_lab_1"
+  },
+  {
+   "key": "mus_lab_2",
+   "kind": "stem",
+   "dur": 60,
+   "p": "Uneasy clinical underscore in a forensic lab at night. Sparse felt piano and glassy synth over a low soft heartbeat pulse. A minor, 66 bpm, loopable.",
+   "was": "mus_s2_lab_2"
+  },
+  {
+   "key": "mus_lab_3",
+   "kind": "stem",
+   "dur": 60,
+   "p": "Tense clinical underscore. Felt piano, low heartbeat pulse, detuned tape synth and a high sustained bowed tone. A minor, 66 bpm, loopable.",
+   "was": "mus_s2_lab_3"
+  },
+  {
+   "key": "mus_kensington_1",
+   "kind": "stem",
+   "dur": 60,
+   "p": "Calm, wandering underscore for a snowy city market. Felt piano and bowed double bass, with a slowed, reverbed bell folded into a soft pad. E minor, 66 bpm, loopable.",
+   "was": "mus_s3_kensington_1"
+  },
+  {
+   "key": "mus_kensington_2",
+   "kind": "stem",
+   "dur": 60,
+   "p": "Uneasy underscore for a snowy city market, as if being followed. Felt piano, bowed bass, reverbed bell pad over a low heartbeat pulse. E minor, 66 bpm, loopable.",
+   "was": "mus_s3_kensington_2"
+  },
+  {
+   "key": "mus_kensington_3",
+   "kind": "stem",
+   "dur": 60,
+   "p": "Tense underscore for a snowy city market. Felt piano, bowed bass, heartbeat pulse, detuned tape synth and a high sustained tone. E minor, 66 bpm, loopable.",
+   "was": "mus_s3_kensington_3"
+  },
+  {
+   "key": "mus_clinic_1",
+   "kind": "stem",
+   "dur": 60,
+   "p": "Calm, quietly sad underscore in a small veterinary clinic. Felt piano and soft bowed bass, restrained grief. C minor, 66 bpm, loopable.",
+   "was": "mus_s3_clinic_1"
+  },
+  {
+   "key": "mus_clinic_2",
+   "kind": "stem",
+   "dur": 60,
+   "p": "Uneasy, sad underscore in a small clinic. Felt piano and bowed bass over a low soft heartbeat pulse. C minor, 66 bpm, loopable.",
+   "was": "mus_s3_clinic_2"
+  },
+  {
+   "key": "mus_clinic_3",
+   "kind": "stem",
+   "dur": 60,
+   "p": "Tense, sad underscore. Felt piano, bowed bass, heartbeat pulse, detuned tape synth and a high sustained tone. C minor, 66 bpm, loopable.",
+   "was": "mus_s3_clinic_3"
+  },
+  {
+   "key": "mus_parkdale_1",
+   "kind": "stem",
+   "dur": 60,
+   "p": "Calm, lonely 2 a.m. underscore in an old apartment. Very sparse felt piano and a warm worn tape pad. D minor, 66 bpm, loopable.",
+   "was": "mus_s4_apartment_1"
+  },
+  {
+   "key": "mus_parkdale_2",
+   "kind": "stem",
+   "dur": 60,
+   "p": "Uneasy 2 a.m. underscore in an old apartment, something is wrong. Sparse felt piano and tape pad over a low heartbeat pulse. D minor, 66 bpm, loopable.",
+   "was": "mus_s4_apartment_2"
+  },
+  {
+   "key": "mus_parkdale_3",
+   "kind": "stem",
+   "dur": 60,
+   "p": "Tense 2 a.m. underscore, an intruder may be close. Felt piano, heartbeat pulse, detuned tape synth and a high sustained tone. D minor, 66 bpm, loopable.",
+   "was": "mus_s4_apartment_3"
+  },
+  {
+   "key": "mus_spit_1",
+   "kind": "stem",
+   "dur": 60,
+   "p": "Cold, open, still underscore on a windy lake breakwater at night. Felt piano notes far apart, bowed bass drone, wind-like noise. D minor, 60 bpm, loopable.",
+   "was": "mus_s5_spit_1"
+  },
+  {
+   "key": "mus_spit_2",
+   "kind": "stem",
+   "dur": 60,
+   "p": "Uneasy confrontation underscore on a windy lake breakwater at night. Felt piano, bowed bass drone, low heartbeat pulse. D minor, 60 bpm, loopable.",
+   "was": "mus_s5_spit_2"
+  },
+  {
+   "key": "mus_spit_3",
+   "kind": "stem",
+   "dur": 60,
+   "p": "Tense final confrontation underscore. Felt piano, bowed bass, heartbeat pulse, detuned tape synth and a high sustained tone, still restrained. D minor, 60 bpm, loopable.",
+   "was": "mus_s5_spit_3"
+  },
+  {
+   "key": "mus_end1_1",
+   "kind": "music",
+   "dur": 60,
+   "p": "Quiet resolution. Solo felt piano plays a simple four-note phrase twice and finally resolves it cleanly, warm but tired, very sparse. D major ending, 60 bpm.",
+   "was": "mus_end1"
+  },
+  {
+   "key": "mus_end2_1",
+   "kind": "music",
+   "dur": 60,
+   "p": "Solemn, sparse felt piano phrase that slowly loses its way and stops mid-phrase, unresolved, cold and quiet. D minor, 60 bpm.",
+   "was": "mus_end2"
+  },
+  {
+   "key": "mus_end3_1",
+   "kind": "music",
+   "dur": 60,
+   "p": "Unsettled, open ending. Bowed bass drone and sparse felt piano over cold wind texture, never resolving, quietly ominous. D minor, 60 bpm.",
+   "was": "mus_end3"
+  },
+  {
+   "key": "amb_hub",
+   "kind": "bed",
+   "dur": 30,
+   "p": "Inside a parked car at night in a winter city: engine off, wind outside, faint distant traffic, a heater ticking. Quiet, no voices, no music."
+  },
+  {
+   "key": "amb_interview",
+   "kind": "bed",
+   "dur": 30,
+   "p": "Police interview room room tone: low fluorescent hum, ventilation, a distant door down a corridor. Very still, no voices, no music."
+  },
+  {
+   "key": "amb_end1",
+   "kind": "bed",
+   "dur": 30,
+   "p": "A quiet apartment at night with soft fire crackle of paper burning in a sink and wind on a window. No voices, no music."
+  },
+  {
+   "key": "amb_end3",
+   "kind": "bed",
+   "dur": 30,
+   "p": "Open lake wind at night over empty water, slow and lonely. No voices, no music."
+  },
+  {
+   "key": "sfx_lab_3",
+   "kind": "spot",
+   "dur": 2,
+   "p": "An electronic badge reader beep and a heavy lab door unlocking."
+  },
+  {
+   "key": "sfx_lab_sig",
+   "kind": "signature",
+   "dur": 6,
+   "p": "A laboratory instrument whirring and a small printer feeding out a paper readout."
+  },
+  {
+   "key": "sfx_kensington_3",
+   "kind": "spot",
+   "dur": 3,
+   "p": "A streetcar bell ringing twice, a block away on a snowy street."
+  },
+  {
+   "key": "sfx_clinic_3",
+   "kind": "spot",
+   "dur": 5,
+   "p": "A desk phone on hold playing thin tinny hold music, heard from across a small room."
+  },
+  {
+   "key": "sfx_spit_3",
+   "kind": "spot",
+   "dur": 3,
+   "p": "Icy lake spray hitting concrete rubble in strong wind."
+  },
+  {
+   "key": "sfx_kensington_sus",
+   "kind": "spot",
+   "dur": 4,
+   "p": "Footsteps in snow behind the listener that stop abruptly, then silence."
+  },
+  {
+   "key": "sfx_clinic_sus",
+   "kind": "spot",
+   "dur": 6,
+   "p": "A medical monitor beeping, slightly irregular and off tempo, unsettling."
+  },
+  {
+   "key": "sfx_parkdale_sus",
+   "kind": "spot",
+   "dur": 5,
+   "p": "An old radiator knocking in a slow pattern that sounds like footsteps in the next room."
+  },
+  {
+   "key": "mus_hub_1",
+   "kind": "stem",
+   "dur": 60,
+   "p": "Calm, thoughtful underscore for planning the next move at night in a city. Sparse felt piano and a soft cold pad. D minor, 66 bpm, loopable."
+  },
+  {
+   "key": "mus_hub_2",
+   "kind": "stem",
+   "dur": 60,
+   "p": "Uneasy underscore for planning the next move at night, the net is tightening. Sparse felt piano and cold pad over a low heartbeat pulse. D minor, 66 bpm, loopable."
+  },
+  {
+   "key": "mus_hub_3",
+   "kind": "stem",
+   "dur": 60,
+   "p": "Tense underscore, close to being caught. Felt piano, heartbeat pulse, detuned tape synth and a high sustained bowed tone. D minor, 66 bpm, loopable."
+  }
+ ]
+}

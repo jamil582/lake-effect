@@ -1,0 +1,670 @@
+{
+ "c_theo": {
+  "src": "media/c_theo.mp4",
+  "loop": true
+ },
+ "ref_rowan": {
+  "src": "media/ref_rowan.png",
+  "loop": true
+ },
+ "ref_ines": {
+  "src": "media/ref_ines.png",
+  "loop": true
+ },
+ "ref_theo": {
+  "src": "media/ref_theo.png",
+  "loop": true
+ },
+ "ref_gord": {
+  "src": "media/ref_gord.png",
+  "loop": true
+ },
+ "ref_morrow": {
+  "src": "media/ref_morrow.png",
+  "loop": true
+ },
+ "c_rowan": {
+  "src": "media/c_rowan.mp4",
+  "loop": true
+ },
+ "c_ines": {
+  "src": "media/c_ines.mp4",
+  "loop": true
+ },
+ "c_ines_hard": {
+  "src": "media/c_ines_hard.mp4",
+  "loop": true
+ },
+ "c_theo_spit": {
+  "src": "media/c_theo_spit.mp4",
+  "loop": true
+ },
+ "title_open": {
+  "src": "media/title_open.mp4",
+  "loop": true
+ },
+ "s1_cherry_beach": {
+  "src": "media/s1_cherry_beach.mp4",
+  "loop": true
+ },
+ "map_toronto": {
+  "src": "media/map_toronto.png",
+  "loop": true
+ },
+ "s3_kensington": {
+  "src": "media/s3_kensington.mp4",
+  "loop": true
+ },
+ "s3_clinic": {
+  "src": "media/s3_clinic.mp4",
+  "loop": true
+ },
+ "s2_lab": {
+  "src": "media/s2_lab.mp4",
+  "loop": true
+ },
+ "s4_apartment": {
+  "src": "media/s4_apartment.mp4",
+  "loop": true
+ },
+ "s5_spit": {
+  "src": "media/s5_spit.mp4",
+  "loop": true
+ },
+ "end_badge": {
+  "src": "media/end_badge.mp4",
+  "loop": true
+ },
+ "end_court": {
+  "src": "media/end_court.mp4",
+  "loop": true
+ },
+ "end_exposed": {
+  "src": "media/end_exposed.mp4",
+  "loop": true
+ },
+ "end_ledger": {
+  "src": "media/end_ledger.mp4",
+  "loop": true
+ },
+ "trailer_t1": {
+  "src": "media/trailer_t1.mp4",
+  "loop": true
+ },
+ "trailer_t2": {
+  "src": "media/trailer_t2.mp4",
+  "loop": true
+ },
+ "trailer_t3": {
+  "src": "media/trailer_t3.mp4",
+  "loop": true
+ },
+ "c_ines_doubt": {
+  "src": "media/c_ines_doubt.mp4",
+  "loop": true
+ },
+ "c_theo_tell": {
+  "src": "media/c_theo_tell.mp4",
+  "loop": true
+ },
+ "c_gord": {
+  "src": "media/c_gord.mp4",
+  "loop": true
+ },
+ "c_gord_excited": {
+  "src": "media/c_gord_excited.mp4",
+  "loop": true
+ },
+ "c_morrow": {
+  "src": "media/c_morrow.mp4",
+  "loop": true
+ },
+ "c_morrow_angry": {
+  "src": "media/c_morrow_angry.mp4",
+  "loop": true
+ },
+ "trailer_r1": {
+  "src": "media/trailer_r1.mp4",
+  "loop": true
+ },
+ "trailer_r2": {
+  "src": "media/trailer_r2.mp4",
+  "loop": true
+ },
+ "trailer_r3": {
+  "src": "media/trailer_r3.mp4",
+  "loop": true
+ },
+ "vo_gord_k2": {
+  "src": "media/vo_gord_k2.mp3",
+  "loop": false
+ },
+ "vo_gord_k3": {
+  "src": "media/vo_gord_k3.mp3",
+  "loop": false
+ },
+ "vo_gord_k5": {
+  "src": "media/vo_gord_k5.mp3",
+  "loop": false
+ },
+ "vo_gord_k6": {
+  "src": "media/vo_gord_k6.mp3",
+  "loop": false
+ },
+ "vo_ines_a2": {
+  "src": "media/vo_ines_a2.mp3",
+  "loop": false
+ },
+ "vo_ines_a4": {
+  "src": "media/vo_ines_a4.mp3",
+  "loop": false
+ },
+ "vo_ines_a5l": {
+  "src": "media/vo_ines_a5l.mp3",
+  "loop": false
+ },
+ "vo_ines_a5q": {
+  "src": "media/vo_ines_a5q.mp3",
+  "loop": false
+ },
+ "vo_ines_a5t": {
+  "src": "media/vo_ines_a5t.mp3",
+  "loop": false
+ },
+ "vo_ines_a7r": {
+  "src": "media/vo_ines_a7r.mp3",
+  "loop": false
+ },
+ "vo_ines_lock": {
+  "src": "media/vo_ines_lock.mp3",
+  "loop": false
+ },
+ "vo_ines_p40": {
+  "src": "media/vo_ines_p40.mp3",
+  "loop": false
+ },
+ "vo_ines_p70": {
+  "src": "media/vo_ines_p70.mp3",
+  "loop": false
+ },
+ "vo_rowan_e1_a": {
+  "src": "media/vo_rowan_e1_a.mp3",
+  "loop": false
+ },
+ "vo_rowan_e1_c": {
+  "src": "media/vo_rowan_e1_c.mp3",
+  "loop": false
+ },
+ "vo_rowan_e1_hid": {
+  "src": "media/vo_rowan_e1_hid.mp3",
+  "loop": false
+ },
+ "vo_rowan_e1_nohid": {
+  "src": "media/vo_rowan_e1_nohid.mp3",
+  "loop": false
+ },
+ "vo_rowan_e2_b": {
+  "src": "media/vo_rowan_e2_b.mp3",
+  "loop": false
+ },
+ "vo_rowan_e2_confess": {
+  "src": "media/vo_rowan_e2_confess.mp3",
+  "loop": false
+ },
+ "vo_rowan_e2_warrant": {
+  "src": "media/vo_rowan_e2_warrant.mp3",
+  "loop": false
+ },
+ "vo_rowan_e3": {
+  "src": "media/vo_rowan_e3.mp3",
+  "loop": false
+ },
+ "vo_rowan_title": {
+  "src": "media/vo_rowan_title.mp3",
+  "loop": false
+ },
+ "vo_theo_b2": {
+  "src": "media/vo_theo_b2.mp3",
+  "loop": false
+ },
+ "vo_theo_b4": {
+  "src": "media/vo_theo_b4.mp3",
+  "loop": false
+ },
+ "vo_theo_b5": {
+  "src": "media/vo_theo_b5.mp3",
+  "loop": false
+ },
+ "vo_morrow_v2": {
+  "src": "media/vo_morrow_v2.mp3",
+  "loop": false
+ },
+ "vo_morrow_v3": {
+  "src": "media/vo_morrow_v3.mp3",
+  "loop": false
+ },
+ "vo_morrow_v4": {
+  "src": "media/vo_morrow_v4.mp3",
+  "loop": false
+ },
+ "vo_morrow_v6": {
+  "src": "media/vo_morrow_v6.mp3",
+  "loop": false
+ },
+ "vo_theo_t1": {
+  "src": "media/vo_theo_t1.mp3",
+  "loop": false
+ },
+ "vo_theo_t2": {
+  "src": "media/vo_theo_t2.mp3",
+  "loop": false
+ },
+ "vo_theo_t3": {
+  "src": "media/vo_theo_t3.mp3",
+  "loop": false
+ },
+ "vo_theo_h3b": {
+  "src": "media/vo_theo_h3b.mp3",
+  "loop": false
+ },
+ "vo_ines_h3c": {
+  "src": "media/vo_ines_h3c.mp3",
+  "loop": false
+ },
+ "vo_ines_h4": {
+  "src": "media/vo_ines_h4.mp3",
+  "loop": false
+ },
+ "vo_theo_f2": {
+  "src": "media/vo_theo_f2.mp3",
+  "loop": false
+ },
+ "amb_title": {
+  "src": "media/amb_title.mp3",
+  "loop": true
+ },
+ "amb_beach": {
+  "src": "media/amb_beach.mp3",
+  "loop": true
+ },
+ "amb_lab": {
+  "src": "media/amb_lab.mp3",
+  "loop": true
+ },
+ "amb_kensington": {
+  "src": "media/amb_kensington.mp3",
+  "loop": true
+ },
+ "amb_clinic": {
+  "src": "media/amb_clinic.mp3",
+  "loop": true
+ },
+ "amb_parkdale": {
+  "src": "media/amb_parkdale.mp3",
+  "loop": true
+ },
+ "amb_spit": {
+  "src": "media/amb_spit.mp3",
+  "loop": true
+ },
+ "sfx_beach_1": {
+  "src": "media/sfx_beach_1.mp3",
+  "loop": false
+ },
+ "sfx_beach_2": {
+  "src": "media/sfx_beach_2.mp3",
+  "loop": false
+ },
+ "sfx_beach_sus": {
+  "src": "media/sfx_beach_sus.mp3",
+  "loop": false
+ },
+ "sfx_beach_3": {
+  "src": "media/sfx_beach_3.mp3",
+  "loop": false
+ },
+ "sfx_lab_1": {
+  "src": "media/sfx_lab_1.mp3",
+  "loop": false
+ },
+ "sfx_lab_2": {
+  "src": "media/sfx_lab_2.mp3",
+  "loop": false
+ },
+ "sfx_kensington_1": {
+  "src": "media/sfx_kensington_1.mp3",
+  "loop": false
+ },
+ "sfx_kensington_2": {
+  "src": "media/sfx_kensington_2.mp3",
+  "loop": false
+ },
+ "sfx_clinic_1": {
+  "src": "media/sfx_clinic_1.mp3",
+  "loop": false
+ },
+ "sfx_clinic_2": {
+  "src": "media/sfx_clinic_2.mp3",
+  "loop": false
+ },
+ "sfx_parkdale_1": {
+  "src": "media/sfx_parkdale_1.mp3",
+  "loop": false
+ },
+ "sfx_parkdale_2": {
+  "src": "media/sfx_parkdale_2.mp3",
+  "loop": false
+ },
+ "sfx_parkdale_3": {
+  "src": "media/sfx_parkdale_3.mp3",
+  "loop": false
+ },
+ "sfx_spit_1": {
+  "src": "media/sfx_spit_1.mp3",
+  "loop": false
+ },
+ "sfx_spit_2": {
+  "src": "media/sfx_spit_2.mp3",
+  "loop": false
+ },
+ "sfx_lab_sus": {
+  "src": "media/sfx_lab_sus.mp3",
+  "loop": false
+ },
+ "sfx_beach_sig": {
+  "src": "media/sfx_beach_sig.mp3",
+  "loop": false
+ },
+ "sfx_kensington_sig": {
+  "src": "media/sfx_kensington_sig.mp3",
+  "loop": false
+ },
+ "sfx_clinic_sig": {
+  "src": "media/sfx_clinic_sig.mp3",
+  "loop": false
+ },
+ "sfx_radiator": {
+  "src": "media/sfx_radiator.mp3",
+  "loop": false
+ },
+ "sfx_parkdale_sig": {
+  "src": "media/sfx_parkdale_sig.mp3",
+  "loop": false
+ },
+ "sfx_spit_sig": {
+  "src": "media/sfx_spit_sig.mp3",
+  "loop": false
+ },
+ "sfx_token": {
+  "src": "media/sfx_token.mp3",
+  "loop": false
+ },
+ "sfx_end1_sig": {
+  "src": "media/sfx_end1_sig.mp3",
+  "loop": false
+ },
+ "amb_end2": {
+  "src": "media/amb_end2.mp3",
+  "loop": true
+ },
+ "sfx_end3_sig": {
+  "src": "media/sfx_end3_sig.mp3",
+  "loop": false
+ },
+ "mus_title_1": {
+  "src": "media/mus_title_1.mp3",
+  "loop": false
+ },
+ "mus_beach_1": {
+  "src": "media/mus_beach_1.mp3",
+  "loop": true
+ },
+ "mus_beach_2": {
+  "src": "media/mus_beach_2.mp3",
+  "loop": true
+ },
+ "mus_beach_3": {
+  "src": "media/mus_beach_3.mp3",
+  "loop": true
+ },
+ "mus_lab_1": {
+  "src": "media/mus_lab_1.mp3",
+  "loop": true
+ },
+ "mus_lab_2": {
+  "src": "media/mus_lab_2.mp3",
+  "loop": true
+ },
+ "mus_lab_3": {
+  "src": "media/mus_lab_3.mp3",
+  "loop": true
+ },
+ "mus_kensington_1": {
+  "src": "media/mus_kensington_1.mp3",
+  "loop": true
+ },
+ "mus_kensington_2": {
+  "src": "media/mus_kensington_2.mp3",
+  "loop": true
+ },
+ "mus_kensington_3": {
+  "src": "media/mus_kensington_3.mp3",
+  "loop": true
+ },
+ "mus_clinic_1": {
+  "src": "media/mus_clinic_1.mp3",
+  "loop": true
+ },
+ "mus_clinic_2": {
+  "src": "media/mus_clinic_2.mp3",
+  "loop": true
+ },
+ "mus_clinic_3": {
+  "src": "media/mus_clinic_3.mp3",
+  "loop": true
+ },
+ "mus_parkdale_1": {
+  "src": "media/mus_parkdale_1.mp3",
+  "loop": true
+ },
+ "mus_parkdale_2": {
+  "src": "media/mus_parkdale_2.mp3",
+  "loop": true
+ },
+ "mus_parkdale_3": {
+  "src": "media/mus_parkdale_3.mp3",
+  "loop": true
+ },
+ "mus_spit_1": {
+  "src": "media/mus_spit_1.mp3",
+  "loop": true
+ },
+ "mus_spit_2": {
+  "src": "media/mus_spit_2.mp3",
+  "loop": true
+ },
+ "mus_spit_3": {
+  "src": "media/mus_spit_3.mp3",
+  "loop": true
+ },
+ "mus_end1_1": {
+  "src": "media/mus_end1_1.mp3",
+  "loop": false
+ },
+ "mus_end2_1": {
+  "src": "media/mus_end2_1.mp3",
+  "loop": false
+ },
+ "mus_end3_1": {
+  "src": "media/mus_end3_1.mp3",
+  "loop": false
+ },
+ "amb_hub": {
+  "src": "media/amb_hub.mp3",
+  "loop": true
+ },
+ "amb_interview": {
+  "src": "media/amb_interview.mp3",
+  "loop": true
+ },
+ "amb_end1": {
+  "src": "media/amb_end1.mp3",
+  "loop": true
+ },
+ "amb_end3": {
+  "src": "media/amb_end3.mp3",
+  "loop": true
+ },
+ "sfx_lab_3": {
+  "src": "media/sfx_lab_3.mp3",
+  "loop": false
+ },
+ "sfx_lab_sig": {
+  "src": "media/sfx_lab_sig.mp3",
+  "loop": false
+ },
+ "sfx_kensington_3": {
+  "src": "media/sfx_kensington_3.mp3",
+  "loop": false
+ },
+ "sfx_clinic_3": {
+  "src": "media/sfx_clinic_3.mp3",
+  "loop": false
+ },
+ "sfx_spit_3": {
+  "src": "media/sfx_spit_3.mp3",
+  "loop": false
+ },
+ "sfx_kensington_sus": {
+  "src": "media/sfx_kensington_sus.mp3",
+  "loop": false
+ },
+ "sfx_clinic_sus": {
+  "src": "media/sfx_clinic_sus.mp3",
+  "loop": false
+ },
+ "sfx_parkdale_sus": {
+  "src": "media/sfx_parkdale_sus.mp3",
+  "loop": false
+ },
+ "mus_hub_1": {
+  "src": "media/mus_hub_1.mp3",
+  "loop": true
+ },
+ "mus_hub_2": {
+  "src": "media/mus_hub_2.mp3",
+  "loop": true
+ },
+ "mus_hub_3": {
+  "src": "media/mus_hub_3.mp3",
+  "loop": true
+ },
+ "ls_vo_ines_a4": {
+  "src": "media/ls_vo_ines_a4.mp4",
+  "loop": false
+ },
+ "ls_vo_gord_k6": {
+  "src": "media/ls_vo_gord_k6.mp4",
+  "loop": false
+ },
+ "ls_vo_gord_k5": {
+  "src": "media/ls_vo_gord_k5.mp4",
+  "loop": false
+ },
+ "ls_vo_gord_k3": {
+  "src": "media/ls_vo_gord_k3.mp4",
+  "loop": false
+ },
+ "ls_vo_gord_k2": {
+  "src": "media/ls_vo_gord_k2.mp4",
+  "loop": false
+ },
+ "ls_vo_theo_b5": {
+  "src": "media/ls_vo_theo_b5.mp4",
+  "loop": false
+ },
+ "ls_vo_theo_b4": {
+  "src": "media/ls_vo_theo_b4.mp4",
+  "loop": false
+ },
+ "ls_vo_ines_a5q": {
+  "src": "media/ls_vo_ines_a5q.mp4",
+  "loop": false
+ },
+ "ls_vo_ines_p70": {
+  "src": "media/ls_vo_ines_p70.mp4",
+  "loop": false
+ },
+ "ls_vo_ines_a2": {
+  "src": "media/ls_vo_ines_a2.mp4",
+  "loop": false
+ },
+ "ls_vo_theo_h3b": {
+  "src": "media/ls_vo_theo_h3b.mp4",
+  "loop": false
+ },
+ "ls_vo_theo_b2": {
+  "src": "media/ls_vo_theo_b2.mp4",
+  "loop": false
+ },
+ "ls_vo_ines_a5t": {
+  "src": "media/ls_vo_ines_a5t.mp4",
+  "loop": false
+ },
+ "ls_vo_ines_lock": {
+  "src": "media/ls_vo_ines_lock.mp4",
+  "loop": false
+ },
+ "ls_vo_theo_t1": {
+  "src": "media/ls_vo_theo_t1.mp4",
+  "loop": false
+ },
+ "ls_vo_ines_a7r": {
+  "src": "media/ls_vo_ines_a7r.mp4",
+  "loop": false
+ },
+ "ls_vo_theo_t2": {
+  "src": "media/ls_vo_theo_t2.mp4",
+  "loop": false
+ },
+ "ls_vo_theo_t3": {
+  "src": "media/ls_vo_theo_t3.mp4",
+  "loop": false
+ },
+ "ls_vo_ines_a5l": {
+  "src": "media/ls_vo_ines_a5l.mp4",
+  "loop": false
+ },
+ "ls_vo_ines_p40": {
+  "src": "media/ls_vo_ines_p40.mp4",
+  "loop": false
+ },
+ "ls_vo_ines_h3c": {
+  "src": "media/ls_vo_ines_h3c.mp4",
+  "loop": false
+ },
+ "ls_vo_morrow_v6": {
+  "src": "media/ls_vo_morrow_v6.mp4",
+  "loop": false
+ },
+ "ls_vo_morrow_v4": {
+  "src": "media/ls_vo_morrow_v4.mp4",
+  "loop": false
+ },
+ "ls_vo_morrow_v2": {
+  "src": "media/ls_vo_morrow_v2.mp4",
+  "loop": false
+ },
+ "ls_vo_theo_f2": {
+  "src": "media/ls_vo_theo_f2.mp4",
+  "loop": false
+ },
+ "ls_vo_ines_h4": {
+  "src": "media/ls_vo_ines_h4.mp4",
+  "loop": false
+ },
+ "ls_vo_morrow_v3": {
+  "src": "media/ls_vo_morrow_v3.mp4",
+  "loop": false
+ }
+}

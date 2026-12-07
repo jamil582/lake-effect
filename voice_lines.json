@@ -1,0 +1,537 @@
+{
+ "title": "Lake Effect voice lines",
+ "version": 1,
+ "date": "2026-12-06",
+ "key_scheme": "vo_<voice>_<line>; <line> is the dialogue node id in index.html (S), with a suffix where a node's text has variants. Add each key to manifest.json with src media/<key>.mp3.",
+ "model": "eleven_v3 through the Runway API. v3_text adds ElevenLabs v3 audio tags in square brackets; text is the exact subtitle. Strip tags if using eleven_v4.",
+ "pronunciation": {
+  "Ines": "ee-NEZ, stress on the second syllable. If a take says 'eye-nez' or 'EE-nez', generate with the respelling 'Ee-NEZ' and keep the subtitle as Ines.",
+  "Ashe": "ASH, one syllable",
+  "Pruitt": "PROO-it",
+  "Jameson": "JAME-uh-sun (Jameson Avenue, Parkdale)",
+  "Marion": "MAIR-ee-un",
+  "Centre": "Canadian spelling, normal 'center'",
+  "Leafs": "LEEFS"
+ },
+ "voices": {
+  "rowan": {
+   "name": "Rowan Ashe",
+   "age": 38,
+   "used": "Title narration and the three endings only. Every other Rowan line stays on-screen text.",
+   "design_prompt": "An androgynous adult voice in a mid-low register, late thirties, neither clearly masculine nor feminine. Canadian English with a flat west-end Toronto accent. Dry, quiet and close to the microphone, as if speaking at 2 a.m. so as not to wake anyone. Tired underneath, very even, precise consonants, no vocal fry, no theatrical warmth.",
+   "tone": "Dry, controlled, confessional. Never performs emotion.",
+   "pace": "Slow and even, about 140 words a minute, with real pauses at full stops.",
+   "accent": "Toronto Canadian English. Do not add a Filipino or Scottish accent; the heritage is in the character, not the vowels.",
+   "settings": {
+    "stability": "Robust",
+    "note": "Consistency matters more than range for narration across four separate clips."
+   }
+  },
+  "ines": {
+   "name": "Det. Sgt. Ines Ferreira",
+   "age": 49,
+   "design_prompt": "A woman in her late forties with an alto voice, a little husky from years of cold coffee and late shifts. Born and raised in Toronto to Portuguese parents: Canadian English with a light Portuguese colour on some vowels, not a foreign accent. Clipped, practical, authoritative, warm only in short flashes. Speaks like a homicide detective who has stopped being impressed.",
+   "tone": "Clipped and professional; warmth is rationed. Calls everyone by surname.",
+   "pace": "Brisk, quicker when she has a theory, slower and with longer pauses as suspicion rises.",
+   "accent": "Toronto English first. Portuguese shows only in names and the odd vowel. She says Ashe with a hard, short a.",
+   "settings": {
+    "stability": "Natural"
+   }
+  },
+  "theo": {
+   "name": "Theo Whitlock",
+   "age": 23,
+   "design_prompt": "A young man of twenty-three with a bright, friendly tenor voice. Canadian English from the Greater Toronto Area suburbs, light and quick. Eager and helpful, talks a little too fast and smiles while speaking, the kind of student who finishes your sentences. Underneath, very calm.",
+   "tone": "Eager, too friendly, a touch too fast. In the finale: the same voice with the warmth and the smile removed.",
+   "pace": "Quick, overlapping energy in the lab scenes; slow and level on the Spit.",
+   "accent": "Mississauga, standard GTA Canadian English.",
+   "settings": {
+    "stability": "Natural",
+    "note": "Generate f2 with the same voice and a calmer tag, never a new villain voice."
+   }
+  },
+  "gord": {
+   "name": "Gord Lindqvist",
+   "age": 74,
+   "design_prompt": "A loud, gravelly older man in his seventies with a big laugh. Old-school Toronto working-class accent, thirty years a transit fare collector. Warm, chatty, talks over himself, delighted by his own stories, a little out of breath. Faint Swedish-Canadian flatness on some vowels.",
+   "tone": "Loud, warm, tangential, comic relief.",
+   "pace": "Fast, digressive, runs sentences together, then stops for effect.",
+   "accent": "Old Toronto: Leafs fan, says 'em for them. Only a hint of Swedish.",
+   "settings": {
+    "stability": "Creative",
+    "note": "Generate 4 takes and pick the most alive; Gord benefits from variation."
+   }
+  },
+  "morrow": {
+   "name": "Dr. Leah Morrow",
+   "age": 42,
+   "design_prompt": "A woman in her early forties with a soft, precise, educated voice. Canadian English, Toronto. Quiet and dry, very controlled, the calm of a surgeon talking to a frightened pet owner. Grief held just under the surface; when she is angry the voice drops lower rather than louder.",
+   "tone": "Precise, quiet, dry. Short answers. Anger goes lower, not louder.",
+   "pace": "Measured, unhurried, clean stops.",
+   "accent": "Toronto, neutral professional Canadian English.",
+   "settings": {
+    "stability": "Natural"
+   }
+  }
+ },
+ "lines": [
+  {
+   "key": "vo_rowan_title",
+   "node": "start",
+   "voice": "rowan",
+   "asset": "title_open",
+   "plays": "Title screen, before Begin. New first-person text; the intro card is second person.",
+   "text": "My name is Rowan Ashe. I read poisons for a living, at the Centre of Forensic Sciences. People call me reliable. That's the cover story. At home, under a loose floorboard, there's a black clothbound notebook. One name on every page. Every one of them walked. I never acted on a single page. Writing the name down was enough. Until the bodies began to match it.",
+   "v3_text": "[quietly] My name is Rowan Ashe. I read poisons for a living, at the Centre of Forensic Sciences. People call me reliable. [pause] That's the cover story. At home, under a loose floorboard, there's a black clothbound notebook. One name on every page. Every one of them walked. I never acted on a single page. Writing the name down was enough. [pause] Until the bodies began to match it.",
+   "direction": "Slow, intimate, almost a confession to the player. Let 'That's the cover story' land flat and dry. Small pause before the last sentence, then let it fall away.",
+   "chars": 360,
+   "voice_test": true
+  },
+  {
+   "key": "vo_ines_a2",
+   "node": "a2",
+   "voice": "ines",
+   "asset": "c_ines",
+   "plays": "Always",
+   "text": "Ashe. Good, you're fast. Third one in five weeks. Male, fifties, laid out facing the water. Same as the others.",
+   "v3_text": "Ashe. Good, you're fast. Third one in five weeks. Male, fifties, laid out facing the water. Same as the others.",
+   "direction": "Brisk, on-scene, cold morning. 'Good, you're fast' is approval, not warmth. Rattle off the description like a report.",
+   "chars": 111,
+   "voice_test": true
+  },
+  {
+   "key": "vo_ines_a4",
+   "node": "a4",
+   "voice": "ines",
+   "asset": "c_ines",
+   "plays": "Always",
+   "text": "Wallet says Dale Pruitt. That name ring a bell?",
+   "v3_text": "Wallet says Dale Pruitt. That name ring a bell?",
+   "direction": "Casual on the surface, but she is watching Rowan's face. Tiny beat before 'That name ring a bell?'",
+   "chars": 47,
+   "voice_test": false
+  },
+  {
+   "key": "vo_ines_a5l",
+   "node": "a5l",
+   "voice": "ines",
+   "asset": "c_ines_doubt",
+   "plays": "After Rowan lies about Pruitt (+20)",
+   "text": "Huh. You read every file that comes through the Centre. Okay, Ashe.",
+   "v3_text": "[skeptical] Huh. You read every file that comes through the Centre. [pause] Okay, Ashe.",
+   "direction": "'Huh.' is a small doubt noise. Then flat. 'Okay, Ashe' says she does not believe it and is letting it go for now.",
+   "chars": 67,
+   "voice_test": false
+  },
+  {
+   "key": "vo_ines_a5t",
+   "node": "a5t",
+   "voice": "ines",
+   "asset": "c_ines",
+   "plays": "After Rowan tells the truth (-10)",
+   "text": "Good memory. So our guy picks the ones the courts let walk.",
+   "v3_text": "Good memory. So our guy picks the ones the courts let walk.",
+   "direction": "Pleased, quicker: she has a theory now.",
+   "chars": 59,
+   "voice_test": false
+  },
+  {
+   "key": "vo_ines_a5q",
+   "node": "a5q",
+   "voice": "ines",
+   "asset": "c_ines_doubt",
+   "plays": "After Rowan stays silent",
+   "text": "You've got that look. The one where you know something and decide I don't need to.",
+   "v3_text": "[dryly] You've got that look. The one where you know something and decide I don't need to.",
+   "direction": "Half fond, half warning. Eight years of knowing Rowan in one line. Slower.",
+   "chars": 82,
+   "voice_test": true
+  },
+  {
+   "key": "vo_ines_a7r",
+   "node": "a7r",
+   "voice": "ines",
+   "asset": "c_ines",
+   "plays": "After Rowan reports the pattern (-10)",
+   "text": "A stay, a Charter breach, a recanted witness. You're right. That's our motive. Nice work, Ashe.",
+   "v3_text": "A stay, a Charter breach, a recanted witness. [impressed] You're right. That's our motive. Nice work, Ashe.",
+   "direction": "Counting on her fingers through the first sentence, then genuine praise. The warmest she gets.",
+   "chars": 95,
+   "voice_test": false
+  },
+  {
+   "key": "vo_theo_b2",
+   "node": "b2",
+   "voice": "theo",
+   "asset": "c_theo",
+   "plays": "Always",
+   "text": "You're here late too? I ran the metals on the tokens for you. Brass, pre-2019, no prints. Also, I made you a coffee. Double-double.",
+   "v3_text": "[cheerful] You're here late too? I ran the metals on the tokens for you. Brass, pre-2019, no prints. Also, I made you a coffee. Double-double.",
+   "direction": "Bright and pleased with himself, a little out of breath, offering the coffee like a gift. 'Double-double' with a grin.",
+   "chars": 131,
+   "voice_test": true
+  },
+  {
+   "key": "vo_theo_b4",
+   "node": "b4",
+   "voice": "theo",
+   "asset": "c_theo",
+   "plays": "If Rowan sends Theo home",
+   "text": "Sleep is for people without a serial killer. Night, Rowan.",
+   "v3_text": "[laughs] Sleep is for people without a serial killer. Night, Rowan.",
+   "direction": "Jokey, light. The joke is slightly wrong for a murder case, and he does not notice.",
+   "chars": 58,
+   "voice_test": false
+  },
+  {
+   "key": "vo_theo_b5",
+   "node": "b5",
+   "voice": "theo",
+   "asset": "c_theo",
+   "plays": "If Rowan asks how Theo knew",
+   "text": "Lucky guess. You always start with the object nobody else looks at. I watch how you work.",
+   "v3_text": "Lucky guess. You always start with the object nobody else looks at. I watch how you work.",
+   "direction": "Easy, admiring. 'I watch how you work' should be sweet on first play and chilling on the second.",
+   "chars": 89,
+   "voice_test": false
+  },
+  {
+   "key": "vo_ines_p40",
+   "node": "p40",
+   "voice": "ines",
+   "asset": "c_ines_doubt",
+   "plays": "Hub, first time suspicion passes 40",
+   "text": "Quick one, Ashe. Somebody saw your car near Cherry Beach on Tuesday night. Where were you?",
+   "v3_text": "Quick one, Ashe. [pause] Somebody saw your car near Cherry Beach on Tuesday night. Where were you?",
+   "direction": "Casual opener, then the question lands with a pause before it. This is the first pointed question.",
+   "chars": 90,
+   "voice_test": false
+  },
+  {
+   "key": "vo_ines_p70",
+   "node": "p70",
+   "voice": "ines",
+   "asset": "c_ines_hard",
+   "plays": "Hub, first time suspicion passes 70",
+   "text": "I'm pulling you off the case, Rowan. Hand me your lab access card. Don't make this a thing.",
+   "v3_text": "[quietly] I'm pulling you off the case, Rowan. Hand me your lab access card. [sighs] Don't make this a thing.",
+   "direction": "Quiet and hard. She uses the first name, Rowan, for the only time. Not angry; tired and hurt.",
+   "chars": 91,
+   "voice_test": false
+  },
+  {
+   "key": "vo_ines_lock",
+   "node": "lock",
+   "voice": "ines",
+   "asset": "end_exposed",
+   "plays": "Suspicion hits 100",
+   "text": "We had a warrant for your apartment. Under the floorboard. Clothbound, black, one name per page. You're going to tell me who the Token Man is, and then you're going to tell me about page eleven.",
+   "v3_text": "[slowly] We had a warrant for your apartment. Under the floorboard. Clothbound, black, one name per page. [pause] You're going to tell me who the Token Man is, and then you're going to tell me about page eleven.",
+   "direction": "Slow, deliberate, every phrase its own sentence. She has read page twelve and is frightened of it. 'page eleven' is pointed.",
+   "chars": 194,
+   "voice_test": true
+  },
+  {
+   "key": "vo_gord_k2",
+   "node": "k2",
+   "voice": "gord",
+   "asset": "c_gord",
+   "plays": "Kensington, first visit",
+   "text": "Tokens? Nobody wants 'em! Then last month somebody buys four hundred. Four hundred! Cash. Wanted 'em left in a locker at Union. I told my wife, I said, Marion, that's a weirdo.",
+   "v3_text": "[excited] Tokens? Nobody wants 'em! Then last month somebody buys four hundred. [shouting] Four hundred! Cash. Wanted 'em left in a locker at Union. [laughs] I told my wife, I said, Marion, that's a weirdo.",
+   "direction": "Loud, delighted, outraged on 'Four hundred!' Runs the Marion bit together like a story told a hundred times.",
+   "chars": 176,
+   "voice_test": true
+  },
+  {
+   "key": "vo_gord_k3",
+   "node": "k3",
+   "voice": "gord",
+   "asset": "c_gord",
+   "plays": "If Rowan asks for the buyer's name",
+   "text": "Signed the slip, didn't he. Here. Fancy handwriting.",
+   "v3_text": "Signed the slip, didn't he. Here. Fancy handwriting.",
+   "direction": "Rummaging, then proud of the find. 'Fancy handwriting' is admiring.",
+   "chars": 52,
+   "voice_test": false
+  },
+  {
+   "key": "vo_gord_k5",
+   "node": "k5",
+   "voice": "gord",
+   "asset": "c_gord",
+   "plays": "If Rowan asks about Tuesday",
+   "text": "Leafs game, on the couch, losing my mind. Ask Marion. Ask the neighbours, they heard me through the wall.",
+   "v3_text": "[laughs] Leafs game, on the couch, losing my mind. Ask Marion. Ask the neighbours, they heard me through the wall.",
+   "direction": "Not offended at all; laughing at himself. Speeds up through the alibi list.",
+   "chars": 105,
+   "voice_test": true
+  },
+  {
+   "key": "vo_gord_k6",
+   "node": "k6",
+   "voice": "gord",
+   "asset": "c_gord_excited",
+   "plays": "If Rowan shows the Centre ID (+10)",
+   "text": "Murder! I knew it. Kid picked them up himself in the end. Young, glasses, one of those lanyards round his neck like a hospital. I'm calling the tip line, this is the most exciting week of my life.",
+   "v3_text": "[excited] Murder! I knew it. Kid picked them up himself in the end. Young, glasses, one of those lanyards round his neck like a hospital. [laughs] I'm calling the tip line, this is the most exciting week of my life.",
+   "direction": "Thrilled, too loud, hands waving. The lanyard detail tossed off casually, which is why it matters. Biggest energy in the game.",
+   "chars": 196,
+   "voice_test": true
+  },
+  {
+   "key": "vo_morrow_v2",
+   "node": "v2",
+   "voice": "morrow",
+   "asset": "c_morrow",
+   "plays": "Clinic, first visit",
+   "text": "You're not a detective. Forensics? You look like someone who doesn't sleep either.",
+   "v3_text": "[dryly] You're not a detective. Forensics? You look like someone who doesn't sleep either.",
+   "direction": "Dry, observant, unimpressed. 'Forensics?' a quiet guess. The last phrase is almost sympathetic.",
+   "chars": 82,
+   "voice_test": true
+  },
+  {
+   "key": "vo_morrow_v3",
+   "node": "v3",
+   "voice": "morrow",
+   "asset": "c_morrow",
+   "plays": "If Rowan asks about stock",
+   "text": "Three vials, last month. I reported it. Whoever took them had paperwork, a request for a reference sample. Stamped.",
+   "v3_text": "Three vials, last month. I reported it. Whoever took them had paperwork, a request for a reference sample. Stamped.",
+   "direction": "Factual, slightly defensive: she reported it. 'Stamped.' as its own beat.",
+   "chars": 115,
+   "voice_test": false
+  },
+  {
+   "key": "vo_morrow_v4",
+   "node": "v4",
+   "voice": "morrow",
+   "asset": "c_morrow",
+   "plays": "If Rowan asks gently about Tuesday",
+   "text": "In surgery until two in the morning. A golden retriever with a twisted stomach. There are four nurses who'll tell you so.",
+   "v3_text": "[tired] In surgery until two in the morning. A golden retriever with a twisted stomach. There are four nurses who'll tell you so.",
+   "direction": "Calm, a little weary. The detail about the dog is the vet in her; it softens her.",
+   "chars": 121,
+   "voice_test": true
+  },
+  {
+   "key": "vo_morrow_v6",
+   "node": "v6",
+   "voice": "morrow",
+   "asset": "c_morrow_angry",
+   "plays": "If Rowan presses hard (+20)",
+   "text": "Every day for four years. Then he was dead and I felt nothing. I was in surgery, and the person who picked up those vials wore a lab lanyard, not scrubs. Now get out. I'm calling your sergeant.",
+   "v3_text": "[voice breaking] Every day for four years. Then he was dead and I felt nothing. [angry] I was in surgery, and the person who picked up those vials wore a lab lanyard, not scrubs. Now get out. I'm calling your sergeant.",
+   "direction": "The one break. 'Every day for four years' barely holds; 'I felt nothing' is hollow. Then she recovers into cold anger, lower and quieter, ending on the threat.",
+   "chars": 193,
+   "voice_test": true
+  },
+  {
+   "key": "vo_theo_t1",
+   "node": "t1",
+   "voice": "theo",
+   "asset": "c_theo",
+   "plays": "Centre, night",
+   "text": "Any luck out there? Ines thinks it's somebody with a grudge against the courts.",
+   "v3_text": "Any luck out there? Ines thinks it's somebody with a grudge against the courts.",
+   "direction": "Friendly, curious, fishing a little.",
+   "chars": 79,
+   "voice_test": false
+  },
+  {
+   "key": "vo_theo_t2",
+   "node": "t2",
+   "voice": "theo",
+   "asset": "c_theo_tell",
+   "plays": "If Rowan asks about the stamps",
+   "text": "Everyone? It's in the drawer by the fridge. Why, is something missing?",
+   "v3_text": "[casually] Everyone? It's in the drawer by the fridge. Why, is something missing?",
+   "direction": "Answers too fast, overly casual. 'Why, is something missing?' slightly too light.",
+   "chars": 70,
+   "voice_test": false
+  },
+  {
+   "key": "vo_theo_t3",
+   "node": "t3",
+   "voice": "theo",
+   "asset": "c_theo_tell",
+   "plays": "If Rowan asks about the Token Man",
+   "text": "Honestly? He's doing what the courts won't. Somebody has to keep the books even. Like a ledger.",
+   "v3_text": "[thoughtful] Honestly? He's doing what the courts won't. [warmly] Somebody has to keep the books even. Like a ledger.",
+   "direction": "Starts thoughtful, gets warmer and more sincere as he goes. 'Like a ledger' is said with pleasure, almost a slip he enjoys.",
+   "chars": 95,
+   "voice_test": true
+  },
+  {
+   "key": "vo_theo_h3b",
+   "node": "h3b",
+   "voice": "theo",
+   "asset": "c_theo_tell",
+   "plays": "Parkdale, if Rowan calls Theo",
+   "text": "Of course. I'll be right over to your place on Jameson. Ten minutes.",
+   "v3_text": "Of course. I'll be right over to your place on Jameson. Ten minutes.",
+   "direction": "Instantly helpful, pleased to be asked. 'on Jameson' said as if it is nothing.",
+   "chars": 68,
+   "voice_test": false
+  },
+  {
+   "key": "vo_ines_h3c",
+   "node": "h3c",
+   "voice": "ines",
+   "asset": "c_ines_doubt",
+   "plays": "Parkdale, if Rowan calls Ines",
+   "text": "A break-in and nothing taken? Lock the door, Ashe. I'll send a car by. And I want your theory at dawn.",
+   "v3_text": "[sleepy] A break-in and nothing taken? Lock the door, Ashe. I'll send a car by. And I want your theory at dawn.",
+   "direction": "2 a.m. phone voice, sleepy and sceptical, then a duty kindness, then business.",
+   "chars": 102,
+   "voice_test": false
+  },
+  {
+   "key": "vo_ines_h4",
+   "node": "h4",
+   "voice": "ines",
+   "asset": "c_ines_doubt",
+   "plays": "Naming Theo without enough evidence",
+   "text": "The kid who makes your coffee? Bring me something real, Ashe. Anything.",
+   "v3_text": "[exasperated] The kid who makes your coffee? Bring me something real, Ashe. Anything.",
+   "direction": "Exasperated, close to pleading on 'Anything.'",
+   "chars": 71,
+   "voice_test": false
+  },
+  {
+   "key": "vo_theo_f2",
+   "node": "f2",
+   "voice": "theo",
+   "asset": "c_theo_spit",
+   "plays": "Finale on the Spit",
+   "text": "I knew you'd come. You wrote them down and never finished them, Rowan. So I did. I was keeping your books.",
+   "v3_text": "[calm] I knew you'd come. You wrote them down and never finished them, Rowan. [softly] So I did. I was keeping your books.",
+   "direction": "Same voice, warmth gone. Calm, almost tender, like explaining something obvious. No villain growl. 'I was keeping your books' is soft.",
+   "chars": 106,
+   "voice_test": true
+  },
+  {
+   "key": "vo_rowan_e1_a",
+   "node": "e1",
+   "voice": "rowan",
+   "asset": "end_badge",
+   "plays": "Ending 1, Name the killer, stay free",
+   "text": "Ines arrives with four cruisers. Theo goes into the car still smiling at me. The case closes on the sedative, the stamp and the lanyard, and nobody asks where he learned the names.",
+   "v3_text": "Ines arrives with four cruisers. Theo goes into the car still smiling at me. The case closes on the sedative, the stamp and the lanyard, and nobody asks where he learned the names.",
+   "direction": "Plain, almost relieved. Let 'still smiling at me' sit.",
+   "chars": 180,
+   "voice_test": false
+  },
+  {
+   "key": "vo_rowan_e1_hid",
+   "node": "e1",
+   "voice": "rowan",
+   "asset": "end_badge",
+   "plays": "Ending 1, if the forged slip was pocketed",
+   "text": "That night I burn the slip with my forged name, and then the ledger, page by page, in the sink.",
+   "v3_text": "That night I burn the slip with my forged name, and then the ledger, page by page, in the sink.",
+   "direction": "Quiet and deliberate, a ritual.",
+   "chars": 95,
+   "voice_test": false
+  },
+  {
+   "key": "vo_rowan_e1_nohid",
+   "node": "e1",
+   "voice": "rowan",
+   "asset": "end_badge",
+   "plays": "Ending 1, if the slip went to Ines",
+   "text": "That night the ledger burns, page by page, in the sink.",
+   "v3_text": "That night the ledger burns, page by page, in the sink.",
+   "direction": "Quiet and deliberate, a ritual.",
+   "chars": 55,
+   "voice_test": false
+  },
+  {
+   "key": "vo_rowan_e1_c",
+   "node": "e1",
+   "voice": "rowan",
+   "asset": "end_badge",
+   "plays": "Ending 1, always last",
+   "text": "The radiator knocks. For the first time in years, I sleep.",
+   "v3_text": "The radiator knocks. [pause] For the first time in years, I sleep.",
+   "direction": "The radiator knock plays under this. Lightest read in the game; the last word almost a breath.",
+   "chars": 58,
+   "voice_test": false
+  },
+  {
+   "key": "vo_rowan_e2_confess",
+   "node": "e2",
+   "voice": "rowan",
+   "asset": "end_court",
+   "plays": "Ending 2, if Rowan handed over the ledger",
+   "text": "I put the ledger in Ines's hands before Theo is even cuffed.",
+   "v3_text": "I put the ledger in Ines's hands before Theo is even cuffed.",
+   "direction": "Steady, resolved, no self-pity.",
+   "chars": 60,
+   "voice_test": false
+  },
+  {
+   "key": "vo_rowan_e2_warrant",
+   "node": "e2",
+   "voice": "rowan",
+   "asset": "end_court",
+   "plays": "Ending 2, if the ledger was found by warrant",
+   "text": "Theo is caught. Then Ines asks for a warrant, and finds the ledger under my floor.",
+   "v3_text": "Theo is caught. Then Ines asks for a warrant, and finds the ledger under my floor.",
+   "direction": "Flat, factual; the shame is under it.",
+   "chars": 82,
+   "voice_test": false
+  },
+  {
+   "key": "vo_rowan_e2_b",
+   "node": "e2",
+   "voice": "rowan",
+   "asset": "end_court",
+   "plays": "Ending 2, always last",
+   "text": "At trial his lawyer reads it aloud, page by page: the stay, the breach, the recanted witness, all in my handwriting. I never touched any of them. In court that doesn't matter as much as it should. Ines doesn't look at me once.",
+   "v3_text": "At trial his lawyer reads it aloud, page by page: the stay, the breach, the recanted witness, all in my handwriting. I never touched any of them. In court that doesn't matter as much as it should. [quietly] Ines doesn't look at me once.",
+   "direction": "Courtroom room tone under it. Even, then the last sentence quieter and stopped short, matching the music cutting mid-phrase.",
+   "chars": 226,
+   "voice_test": false
+  },
+  {
+   "key": "vo_rowan_e3",
+   "node": "e3",
+   "voice": "rowan",
+   "asset": "end_ledger",
+   "plays": "Ending 3, Wrong name",
+   "text": "The lake takes the Token Man the way it takes everything, and gives nothing back. The case goes cold. Two weeks later I open the ledger and write a new name on page thirteen, a name I can't prove. Writing it down used to be enough.",
+   "v3_text": "[quietly] The lake takes the Token Man the way it takes everything, and gives nothing back. The case goes cold. Two weeks later I open the ledger and write a new name on page thirteen, a name I can't prove. [pause] Writing it down used to be enough.",
+   "direction": "The coldest read. Slow. 'Writing it down used to be enough' is the hook of the whole game: say it as a realisation, not a line.",
+   "chars": 231,
+   "voice_test": true
+  }
+ ],
+ "totals": {
+  "rowan": {
+   "lines": 9,
+   "chars": 1347
+  },
+  "ines": {
+   "lines": 11,
+   "chars": 1009
+  },
+  "theo": {
+   "lines": 8,
+   "chars": 696
+  },
+  "gord": {
+   "lines": 4,
+   "chars": 529
+  },
+  "morrow": {
+   "lines": 4,
+   "chars": 511
+  },
+  "all": {
+   "lines": 36,
+   "chars": 4092
+  }
+ }
+}

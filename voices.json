@@ -1,0 +1,44 @@
+{
+ "gord": {
+  "candidates": {
+   "1": "d802a61a-6e30-46a0-b46d-4cbd4ef7e7f5",
+   "2": "f456d14f-3431-4d56-95d8-d1739077859a"
+  },
+  "chosen": "1"
+ },
+ "ines": {
+  "candidates": {
+   "1": "44f13834-5397-4da6-a427-7c667d449f11",
+   "2": "808c1246-db65-43f0-8c09-edbe446939df"
+  },
+  "chosen": "1"
+ },
+ "morrow": {
+  "candidates": {
+   "1": "0648e9c6-0d42-4834-aecd-fd25163e4c58",
+   "2": "b9ef1945-c121-436e-96ed-b48a37987feb"
+  },
+  "chosen": "1"
+ },
+ "rowan": {
+  "candidates": {
+   "1": "f7725e7b-2b35-4d39-8279-f212f92ed55b",
+   "2": "459a01bd-6461-48dd-9056-2e25976630b3",
+   "3": "6eb0a0aa-6671-49f6-9f4a-54efa8f301b8",
+   "4": "bd5a0cab-3d18-486c-a5f0-eb0f9716cdd9",
+   "6": "9728a7f1-66fe-4bc4-ac57-4de935aeae60",
+   "5": "afc469b7-360b-466a-a6c8-3cefeeeff7a8",
+   "7": "ff4b8f44-35f7-42df-aa13-69a684fb6579",
+   "8": "80e800dc-314e-44f8-a26f-98f94f61db98",
+   "9": "3e0d0ad6-5a01-436f-97e9-f8434ba4a3c4"
+  },
+  "chosen": "9"
+ },
+ "theo": {
+  "candidates": {
+   "1": "e1eaaa1f-96b6-403a-921f-d9f529391840",
+   "2": "d53868de-3392-46b2-b27b-ac98cb96e6ab"
+  },
+  "chosen": "2"
+ }
+}
