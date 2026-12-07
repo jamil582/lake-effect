@@ -19,7 +19,7 @@
 
 ## How it was made
 
-Every picture, clip, voice, sound effect and piece of music was generated with the [Runway API](https://docs.dev.runwayml.com/), driven by the Python scripts in this repo. The code and prompts were written with Claude as a coding partner.
+Every picture, clip, voice, sound effect and piece of music was generated with the [Runway API](https://docs.dev.runwayml.com/), driven by the Python scripts in this repo.
 
 - **Visuals:** 5 character reference sheets keep faces consistent across 28 five-second clips and the stills they start from (`gen4_image`, `gen4.5`, `gen4_turbo`). Every prompt lives in [`shots.json`](shots.json).
 - **Voices:** 5 designed voices and 36 lines (`eleven_v3`), with 27 lip-sync clips. The script, with delivery directions and pronunciation notes, is in [`voice_lines.json`](voice_lines.json).
